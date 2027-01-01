@@ -3,10 +3,10 @@
     "rappels-pixel@rappels.invalid": {
       "updates": [
         {
-          "version": "1.0.0.19",
-          "update_link": "https://raw.githubusercontent.com/SouSouleBarbu/revoila-firefox/main/Revoila-Firefox-1.0.0.19.xpi",
-          "update_hash": "sha256:3affe9c7c8d3fb8e69f6f53351859bf76de9164518317bf160da703535b29691",
-          "update_size": 134740,
+          "version": "1.0.0.20",
+          "update_link": "https://raw.githubusercontent.com/SouSouleBarbu/revoila-firefox/main/Revoila-Firefox-1.0.0.20.xpi",
+          "update_hash": "sha256:fd32c2b00881f2b82d6efba449a9b34615d1bfe50fdb65301aac2a3015d3cafd",
+          "update_size": 138395,
           "applications": {
             "gecko": {
               "strict_min_version": "142.0"
